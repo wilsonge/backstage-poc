@@ -1,5 +1,5 @@
 app:
-  title: Scaffolded Backstage App
+  title: George Backstage App
   baseUrl: http://localhost:3000
 
 organization:
@@ -33,15 +33,12 @@ backend:
   # workingDirectory: /tmp # Use this to configure a working directory for the scaffolder, defaults to the OS temp-dir
 
 integrations:
-  github:
-    - host: github.com
-      # This is a Personal Access Token or PAT from GitHub. You can find out how to generate this token, and more information
-      # about setting up the GitHub integration here: https://backstage.io/docs/integrations/github/locations#configuration
-      token: ${GITHUB_TOKEN}
-    ### Example for how to add your GitHub Enterprise instance using the API:
-    # - host: ghe.example.net
-    #   apiBaseUrl: https://ghe.example.net/api/v3
-    #   token: ${GHE_TOKEN}
+  gitlab:
+    - host: gitlab:1080
+      apiBaseUrl: https://gitlab:1080/api/v4
+      # This is a Personal Access Token or PAT from GitLab. You can find out how to generate this token, and more information
+      # about setting up the GitLab integration here: https://backstage.io/docs/integrations/gitlab/locations#configuration
+      token: ${GITLAB_TOKEN}
 
 proxy:
   ### Example for how to add a proxy endpoint for the frontend.

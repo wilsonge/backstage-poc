@@ -12,6 +12,7 @@ import {
 import { ScaffolderPage, scaffolderPlugin } from '@backstage/plugin-scaffolder';
 import { orgPlugin } from '@backstage/plugin-org';
 import { SearchPage } from '@backstage/plugin-search';
+// import { gitlabAuthApiRef } from '@backstage/core-plugin-api';
 import {
   TechDocsIndexPage,
   techdocsPlugin,
@@ -56,6 +57,18 @@ const app = createApp({
     });
   },
   components: {
+    // SignInPage: props => (
+    //   <SignInPage
+    //     {...props}
+    //     auto
+    //     provider={{
+    //       id: 'gitlab-auth-provider',
+    //       title: 'GitLab',
+    //       message: 'Sign in using GitLab',
+    //       apiRef: gitlabAuthApiRef,
+    //     }}
+    //   />
+    // ),
     SignInPage: props => <SignInPage {...props} auto providers={['guest']} />,
   },
 });
